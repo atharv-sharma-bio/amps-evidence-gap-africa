@@ -17,6 +17,7 @@ AMPS is a long-term pain condition in children with no injury or inflammation to
 4. Check the tags against 100 abstracts labelled by hand.
 5. Build a gap map comparing AMPS research worldwide with research in sub-Saharan Africa.
 6. Write a plain-language evidence summary.
+7. Publish an interactive evidence map (Plotly): each dot is a study, coloured by treatment, with filters for year, country and study type.
 
 ## Repository layout
 
