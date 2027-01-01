@@ -1,5 +1,4 @@
-# stem-cell-gsk3b-ml
-CREST Gold project: machine learning to predict GSK3B inhibitors relevant to stem-cell signalling
+
 # AMPS evidence gap in Africa
 
 CREST Gold Award project by Atharv Sharma, Grade 10, UWC East Africa (Moshi Campus). Planned start: 1 February 2027.
