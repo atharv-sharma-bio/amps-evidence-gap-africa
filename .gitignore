@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Raw PubMed downloads (abstracts can be copyrighted; keep the queries, not the text)
+data/raw/
+data/interim/
